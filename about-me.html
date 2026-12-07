@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+
+    <style>
+        /* Reset default browser spacing */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* General page styling */
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #bcbcbc;
+            color: #333;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        /* Main About Me container */
+        .about-container {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 40px;
+            background-color: #f6f5f5;
+            border-radius: 16px;
+
+            /* Adds a subtle shadow around the card */
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+
+        /* Profile image styling */
+        .profile-image {
+            width: 220px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid #a41616;
+            flex-shrink: 0;
+        }
+
+        /* Content section */
+        .about-content {
+            flex: 1;
+        }
+
+        /* Name heading */
+        .about-content h1 {
+            font-size: 32px;
+            color: #000000;
+            margin-bottom: 15px;
+        }
+
+        /* Bio paragraph */
+        .about-content p {
+            font-size: 16px;
+            color: #525252;
+            margin-bottom: 22px;
+        }
+
+        /* Skills heading */
+        .about-content h2 {
+            font-size: 19px;
+            color: #000000;
+            margin-bottom: 12px;
+        }
+
+        /* Skills container */
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        /* Individual skill badges */
+        .skill {
+            background-color: #ffebeb;
+            color: #000000;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        /* Responsive design for mobile screens */
+        @media (max-width: 650px) {
+            .about-container {
+                flex-direction: column;
+                text-align: center;
+                padding: 30px 20px;
+                gap: 25px;
+            }
+
+            .profile-image {
+                width: 170px;
+                height: 170px;
+            }
+
+            .about-content h1 {
+                font-size: 27px;
+            }
+
+            /* Center the skill badges on mobile */
+            .skills {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- About Me Section -->
+    <section class="about-container">
+
+        <!-- Placeholder Profile Image -->
+        <img
+            src="https://images.pexels.com/photos/33739391/pexels-photo-33739391.jpeg"
+            alt="Profile placeholder"
+            class="profile-image"
+        >
+
+        <!-- About Me Content -->
+        <div class="about-content">
+
+            <h1>Kota Gonzalez</h1>
+
+            <p>
+                Hello, my name is Kota! I love to draw, paint astronomy, 2D animate, and write stories.
+            </p>
+
+            <h2>My Skills</h2>
+
+            <!-- Skills Badges -->
+            <div class="skills">
+                <span class="skill">Drawing</span>
+                <span class="skill">Painting</span>
+                <span class="skill">Animation</span>
+                <span class="skill">Writing</span>
+            </div>
+
+        </div>
+    </section>
+
+</body>
+</html>

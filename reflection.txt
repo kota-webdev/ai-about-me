@@ -1,0 +1,26 @@
+1. What AI tool did you use?
+
+The AI tool I used was ChatGPT.
+
+2. What was your initial prompt?
+
+My initial prompt: "Create an 'About Me' section for a portfolio website using HTML and CSS only (no JavaScript). It should include:
+- A profile photo on the left (use a placeholder image for now)
+- My name as a heading
+- A short bio paragraph
+- A list of 4 skills displayed as tags/badges
+- Use "lorem ipsum" instead of my information and I can enter that in later.
+
+Make it responsive - should stack vertically on mobile. Use a modern, clean design with a light color scheme. Add comments explaining the CSS."
+
+3. How many total prompts did you use? 
+
+I used 1 prompt.
+
+4. What customizations did you make to the design?
+
+The customizations I made to the design was increasing shadows, changing background and font color, border color, and added a profile photo. 
+
+5. What's one thing the AI code taught you about HTML or CSS?
+
+AI code taught me that it can be efficietly quick, keeping HTML and CSS organized with comments and with structure. 
